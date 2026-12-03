@@ -1,4 +1,3 @@
-
 // =====================================
 // 1. ОТРИМАННЯ ЕЛЕМЕНТІВ
 // =====================================
@@ -109,12 +108,11 @@ const questions = [
         "Ти більше любиш спонтанність чи чіткі плани?",
         "Яке місце ти хотів(-ла) б відвідати найбільше?",
         "Яка дрібниця здатна миттєво покращити тобі настрій?",
-        "Яку річ ти купив(-ла) б просто зараз, якби гроші не мали значення?",
+        "Який твій улюблений сезон року і чому саме він?",
         "Якби можна було на один день помінятися життям із будь-якою людиною, кого б ти обрав(-ла)?",
         "Що тебе більше приваблює: загадковість людини чи її відкритість?",
         "Чи може сильна симпатія виникнути до людини, яку ти майже не знаєш?",
         "Яка риса характеру здається тобі привабливішою за зовнішність?"
-
     ],
 
     // РІВЕНЬ 2 — СВОЇ СВІТИ
@@ -127,8 +125,8 @@ const questions = [
         "В скільки років ти перший раз поцілувався(-лась)?",
         "Який твій улюблений мультфільм та головний герой?",
         "Чи була в тебе дитяча закоханість? Яка це була історія?",
-        "Якби ти міг(-могла) повернутися в один день свого дитинства, який би обрав(-ла)?"
-
+        "Якби ти міг(-могла) повернутися в один день свого дитинства, який би обрав(-ла)?",
+        "Яка домашня традиція або сімейний момент із дитинства тобі найдорожчий?"
     ],
 
     // РІВЕНЬ 3 — НА ОДНІЙ ХВИЛІ
@@ -141,8 +139,8 @@ const questions = [
         "Що може змусити тебе миттєво змінити думку про людину?",
         "Як ти показуєш/проявляєш свою ревність?",
         "Чи часто ти приховуєш справжні емоції?",
-        "Яка риса в людині змушує тебе захотіти спілкуватися з нею більше?"
-
+        "Яка риса в людині змушує тебе захотіти спілкуватися з нею більше?",
+        "Що для тебе означає відчуття безпеки поряд з іншою людиною?"
     ],
 
     // РІВЕНЬ 4 — БЕЗ ФІЛЬТРІВ
@@ -157,7 +155,6 @@ const questions = [
         "Чи дав(-ла) б ти людині другий шанс після брехні?",
         "Що змушує тебе віддалятися від близьких людей?",
         "Чи є щось, про що ти давно хотів(-ла) комусь сказати, але не наважувався(-лася)?"
-
     ],
 
     // РІВЕНЬ 5 — МІЖ РЯДКІВ
@@ -172,7 +169,6 @@ const questions = [
         "Що ти обереш: стабільність чи можливість ризикнути заради мрії?",
         "Яку спільну пригоду ти хотів(-ла) б пережити з людиною, яка зараз поруч?",
         "Якби можна було зазирнути у своє майбутнє, про що ти запитав(-ла) б насамперед?"
-
     ],
 
     // РІВЕНЬ 6 — ТОЧКА ПЕРЕТИНУ
@@ -187,7 +183,6 @@ const questions = [
         "Чи є запитання про тебе, на яке ти боїшся відповідати чесно?",
         "Що ти ніколи не зробиш навіть заради людини, яка тобі дуже подобається?",
         "Якби зараз можна було поставити людині поруч одне абсолютно чесне запитання, що б це було?"
-
     ],
 
     // РІВЕНЬ 7 — ВІД СЛІВ ДО ДІЙ
@@ -202,13 +197,12 @@ const questions = [
         "Що для тебе найважливіше одразу після сексу — обійми й тиша, жарти та легкість, розмова чи можливість трохи побути наодинці зі своїми відчуттями?",
         "Як виглядав би твій ідеальний вечір з нуля — від моменту зустрічі й розмов до фіналу в ліжку?",
         "Що для тебе привабливіше під час близькості — дивитися одне одному в очі чи мати зав'язані очі / приглушене світло, щоб більше зосередитися на дотиках?"
-
     ],
 
     // РІВЕНЬ 8 — ДОТИК У РЕАЛЬНОСТІ
     [
         "Зробіть спільне фото на пам'ять.",
-        "Поцілуй гравця поряд в ту частину тіла яка тобі подобаються.",
+        "Поцілуй гравця поряд у ту частину тіла, яка тобі подобається.",
         "Зніми з партнера(-ки) один елемент одягу максимально повільно й навмисне привертаючи увагу, не поспішаючи переходити до наступного кроку.",
         "Зроби партнеру(-ці) 3-хвилинний масаж спини, шиї чи плечей, поступово змінюючи силу натиску від легкого погладжування до глибшого розминання.",
         "Нахилися якомога ближче й прошепочи на вухо те, що хочеш зробити з партнером(-кою) найближчим часом — максимально детально й відверто.",
@@ -217,11 +211,10 @@ const questions = [
         "Повільно наблизь своє обличчя до обличчя партнера(-ки), зупинившись на відстані пари сантиметрів від губ, і затримайся так на 10 секунд, не цілуючи.",
         "Зафіксуй руки партнера(-ки) (наприклад, притисни їх до ліжка чи м'яко притримай за зап'ястя) і подаруй глибокий, повільний поцілунок, не поспішаючи відпускати.",
         "Зроби те, чого тобі найбільше хочеться прямо в цю секунду — без запитань і зайвих роздумів, просто діючи в межах комфорту обох."
-
     ]
 
-
 ];
+
 
 // =====================================
 // 3. СТАН ГРИ
@@ -364,7 +357,11 @@ function hideAllLevels() {
 
     gameLevels.forEach(function(section) {
 
-        section.style.display = "none";
+        if (section) {
+
+            section.style.display = "none";
+
+        }
 
     });
 
@@ -378,27 +375,48 @@ function hideAllLevels() {
 function resetLevel(levelIndex) {
 
     const state = gameStates[levelIndex];
+    const totalQuestions = questions[levelIndex].length;
 
     state.currentQuestion = 0;
     state.currentPlayer = 1;
     state.finished = false;
 
-    questionTexts[levelIndex].textContent =
-        questions[levelIndex][0];
+    if (questionTexts[levelIndex]) {
 
-    questionNumbers[levelIndex].textContent =
-        "ЗАПИТАННЯ 01 / 10";
+        questionTexts[levelIndex].textContent =
+            questions[levelIndex][0];
 
-    playerTurns[levelIndex].textContent =
-        "Зараз відповідає: Гравець 1";
+    }
 
-    nextButtons[levelIndex].disabled = false;
+    if (questionNumbers[levelIndex]) {
 
-    nextButtons[levelIndex].textContent =
-        "Наступне запитання";
+        questionNumbers[levelIndex].textContent =
+            "ЗАПИТАННЯ 01 / " + String(totalQuestions).padStart(2, "0");
 
-    completionMessages[levelIndex].style.display =
-        "none";
+    }
+
+    if (playerTurns[levelIndex]) {
+
+        playerTurns[levelIndex].textContent =
+            "Зараз відповідає: Гравець 1";
+
+    }
+
+    if (nextButtons[levelIndex]) {
+
+        nextButtons[levelIndex].disabled = false;
+
+        nextButtons[levelIndex].textContent =
+            "Наступне запитання";
+
+    }
+
+    if (completionMessages[levelIndex]) {
+
+        completionMessages[levelIndex].style.display =
+            "none";
+
+    }
 
 }
 
@@ -407,26 +425,38 @@ function resetLevel(levelIndex) {
 // 9. ПОЧАТОК ГРИ
 // =====================================
 
-startButton.addEventListener("click", function() {
+if (startButton) {
 
-    // Приховуємо головну сторінку повністю
-    mainSection.style.display = "none";
+    startButton.addEventListener("click", function() {
 
-    // Приховуємо всі ігрові рівні
-    hideAllLevels();
+        // Приховуємо головну сторінку повністю
+        if (mainSection) {
 
-    // Показуємо меню рівнів
-    levelsSection.style.display = "block";
+            mainSection.style.display = "none";
 
-    // Оновлюємо доступні рівні
-    updateLevels();
+        }
 
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
+        // Приховуємо всі ігрові рівні
+        hideAllLevels();
+
+        // Показуємо меню рівнів
+        if (levelsSection) {
+
+            levelsSection.style.display = "block";
+
+        }
+
+        // Оновлюємо доступні рівні
+        updateLevels();
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
     });
 
-});
+}
 
 
 // =====================================
@@ -446,7 +476,11 @@ levelCards.forEach(function(card) {
         }
 
         // Ховаємо меню рівнів
-        levelsSection.style.display = "none";
+        if (levelsSection) {
+
+            levelsSection.style.display = "none";
+
+        }
 
         // Ховаємо всі ігрові рівні
         hideAllLevels();
@@ -455,7 +489,11 @@ levelCards.forEach(function(card) {
         const levelIndex = level - 1;
 
         // Показуємо вибраний рівень
-        gameLevels[levelIndex].style.display = "block";
+        if (gameLevels[levelIndex]) {
+
+            gameLevels[levelIndex].style.display = "block";
+
+        }
 
         // Починаємо рівень із першого запитання
         resetLevel(levelIndex);
@@ -497,22 +535,38 @@ function nextQuestion(levelIndex) {
             state.currentPlayer === 1 ? 2 : 1;
 
         // Змінюємо текст запитання
-        questionTexts[levelIndex].textContent =
-            levelQuestions[state.currentQuestion];
+        if (questionTexts[levelIndex]) {
+
+            questionTexts[levelIndex].textContent =
+                levelQuestions[state.currentQuestion];
+
+        }
 
         // Змінюємо номер запитання
-        questionNumbers[levelIndex].textContent =
-            "ЗАПИТАННЯ " +
-            String(state.currentQuestion + 1).padStart(2, "0") +
-            " / 10";
+        if (questionNumbers[levelIndex]) {
+
+            questionNumbers[levelIndex].textContent =
+                "ЗАПИТАННЯ " +
+                String(state.currentQuestion + 1).padStart(2, "0") +
+                " / " +
+                String(levelQuestions.length).padStart(2, "0");
+
+        }
 
         // Змінюємо гравця
-        playerTurns[levelIndex].textContent =
-            "Зараз відповідає: Гравець " +
-            state.currentPlayer;
+        if (playerTurns[levelIndex]) {
 
-        // На десятому запитанні змінюємо текст кнопки
-        if (state.currentQuestion === levelQuestions.length - 1) {
+            playerTurns[levelIndex].textContent =
+                "Зараз відповідає: Гравець " +
+                state.currentPlayer;
+
+        }
+
+        // На останньому запитанні змінюємо текст кнопки
+        if (
+            state.currentQuestion === levelQuestions.length - 1 &&
+            nextButtons[levelIndex]
+        ) {
 
             nextButtons[levelIndex].textContent =
                 "Завершити рівень";
@@ -521,7 +575,7 @@ function nextQuestion(levelIndex) {
 
     } else {
 
-        // Після десятого запитання завершуємо рівень
+        // Після останнього запитання завершуємо рівень
         finishLevel(levelIndex);
 
     }
@@ -535,11 +589,15 @@ function nextQuestion(levelIndex) {
 
 nextButtons.forEach(function(button, index) {
 
-    button.addEventListener("click", function() {
+    if (button) {
 
-        nextQuestion(index);
+        button.addEventListener("click", function() {
 
-    });
+            nextQuestion(index);
+
+        });
+
+    }
 
 });
 
@@ -600,30 +658,50 @@ function finishLevel(levelIndex) {
     ];
 
     // Показуємо повідомлення
-    questionTexts[levelIndex].textContent =
-        finishTexts[levelIndex];
+    if (questionTexts[levelIndex]) {
 
-    questionNumbers[levelIndex].textContent =
-        level === 8
-            ? "ГРУ ЗАВЕРШЕНО"
-            : "РІВЕНЬ ЗАВЕРШЕНО";
+        questionTexts[levelIndex].textContent =
+            finishTexts[levelIndex];
 
-    playerTurns[levelIndex].textContent =
-        level === 8
-            ? "Дякуємо за цю спільну подорож!"
-            : "Ви пройшли всі 10 запитань!";
+    }
+
+    if (questionNumbers[levelIndex]) {
+
+        questionNumbers[levelIndex].textContent =
+            level === 8
+                ? "ГРУ ЗАВЕРШЕНО"
+                : "РІВЕНЬ ЗАВЕРШЕНО";
+
+    }
+
+    if (playerTurns[levelIndex]) {
+
+        playerTurns[levelIndex].textContent =
+            level === 8
+                ? "Дякуємо за цю спільну подорож!"
+                : "Ви пройшли всі запитання рівня!";
+
+    }
 
     // Вимикаємо кнопку
-    nextButtons[levelIndex].disabled = true;
+    if (nextButtons[levelIndex]) {
 
-    nextButtons[levelIndex].textContent =
-        level === 8
-            ? "Гру завершено"
-            : "Рівень завершено";
+        nextButtons[levelIndex].disabled = true;
+
+        nextButtons[levelIndex].textContent =
+            level === 8
+                ? "Гру завершено"
+                : "Рівень завершено";
+
+    }
 
     // Показуємо блок завершення
-    completionMessages[levelIndex].style.display =
-        "block";
+    if (completionMessages[levelIndex]) {
+
+        completionMessages[levelIndex].style.display =
+            "block";
+
+    }
 
     // Оновлюємо меню
     updateLevels();
@@ -638,10 +716,18 @@ function finishLevel(levelIndex) {
 function returnToLevels(levelIndex) {
 
     // Ховаємо відкритий рівень
-    gameLevels[levelIndex].style.display = "none";
+    if (gameLevels[levelIndex]) {
+
+        gameLevels[levelIndex].style.display = "none";
+
+    }
 
     // Показуємо меню рівнів
-    levelsSection.style.display = "block";
+    if (levelsSection) {
+
+        levelsSection.style.display = "block";
+
+    }
 
     // Оновлюємо доступні рівні
     updateLevels();
@@ -660,11 +746,15 @@ function returnToLevels(levelIndex) {
 
 backButtons.forEach(function(button, index) {
 
-    button.addEventListener("click", function() {
+    if (button) {
 
-        returnToLevels(index);
+        button.addEventListener("click", function() {
 
-    });
+            returnToLevels(index);
+
+        });
+
+    }
 
 });
 
@@ -674,13 +764,25 @@ backButtons.forEach(function(button, index) {
 // =====================================
 
 // Показуємо головну сторінку
-mainSection.style.display = "flex";
+if (mainSection) {
+
+    mainSection.style.display = "flex";
+
+}
 
 // Показуємо початковий екран
-welcomeSection.style.display = "block";
+if (welcomeSection) {
+
+    welcomeSection.style.display = "block";
+
+}
 
 // Ховаємо меню рівнів
-levelsSection.style.display = "none";
+if (levelsSection) {
+
+    levelsSection.style.display = "none";
+
+}
 
 // Ховаємо всі ігрові рівні
 hideAllLevels();
