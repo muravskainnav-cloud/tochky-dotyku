@@ -1,0 +1,495 @@
+
+/* ==================================
+   КОЛЬОРИ САЙТУ
+================================== */
+
+:root {
+    --background: #18050D;
+    --burgundy: #310B19;
+    --wine: #5B102B;
+    --button: #851E42;
+    --rose: #B83C65;
+    --light: #E6B6C5;
+    --text: #F7E9ED;
+    --muted: #C6A3B0;
+}
+
+
+/* ==================================
+   ОСНОВНІ НАЛАШТУВАННЯ
+================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            #421126 0%,
+            #260B18 45%,
+            #18050D 100%
+        );
+
+    color: var(--text);
+
+    font-family: 'Lora', serif;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ==================================
+   ВЕРХНЄ МЕНЮ
+================================== */
+
+.header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 30px 8%;
+
+    border-bottom: 1px solid rgba(230, 182, 197, 0.12);
+}
+
+.logo {
+    font-family: 'Caveat', cursive;
+
+    font-size: 42px;
+
+    color: var(--light);
+
+    letter-spacing: 1px;
+}
+
+.header-number {
+    color: var(--muted);
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+}
+
+
+/* ==================================
+   ГОЛОВНИЙ БЛОК
+================================== */
+
+main {
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 70px 20px;
+}
+
+.welcome {
+    max-width: 850px;
+
+    width: 100%;
+
+    text-align: center;
+
+    animation: appear 1.2s ease;
+}
+
+
+/* Декоративна лінія */
+
+.decorative-line {
+    width: 65px;
+
+    height: 1px;
+
+    background: var(--rose);
+
+    margin: 0 auto 30px;
+}
+
+
+/* Маленький напис */
+
+.subtitle {
+    color: var(--rose);
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Головний заголовок */
+
+.welcome h1 {
+    font-family: 'Caveat', cursive;
+
+    font-size: clamp(48px, 7vw, 76px);
+
+    line-height: 1.12;
+
+    font-weight: 500;
+
+    color: var(--light);
+
+    margin-bottom: 25px;
+}
+
+.welcome h1 span {
+    display: block;
+
+    color: #F1D5DE;
+}
+
+
+/* Опис */
+
+.description {
+    max-width: 560px;
+
+    margin: 0 auto 40px;
+
+    color: var(--muted);
+
+    font-size: 15px;
+
+    line-height: 2;
+}
+
+
+/* ==================================
+   КНОПКА
+================================== */
+
+.start-button {
+    padding: 18px 55px;
+
+    background: linear-gradient(
+        135deg,
+        #9A294F,
+        #67152F
+    );
+
+    border: 1px solid rgba(230, 182, 197, 0.3);
+
+    border-radius: 4px;
+
+    color: white;
+
+    font-family: 'Lora', serif;
+
+    font-size: 13px;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    transition: 0.4s ease;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.start-button:hover {
+    background: linear-gradient(
+        135deg,
+        #B83C65,
+        #851E42
+    );
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 35px rgba(184, 60, 101, 0.3);
+}
+
+
+/* Нижній напис */
+
+.bottom-text {
+    margin-top: 35px;
+
+    font-family: 'Caveat', cursive;
+
+    font-size: 25px;
+
+    color: #B77A90;
+}
+
+
+/* ==================================
+   FOOTER
+================================== */
+
+footer {
+    padding: 22px;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(230, 182, 197, 0.12);
+}
+
+footer p {
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: #896273;
+}
+
+
+/* ==================================
+   АНІМАЦІЯ
+================================== */
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ==================================
+   ТЕЛЕФОНИ
+================================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 22px 6%;
+    }
+
+    .logo {
+        font-size: 34px;
+    }
+
+    main {
+        padding: 45px 22px;
+    }
+
+    .welcome h1 {
+        font-size: 48px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .start-button {
+        padding: 16px 35px;
+        font-size: 11px;
+    }
+
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-image {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* МЕНЮ РІВНІВ */
+
+.levels {
+    display: none;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.levels h2 {
+    font-family: 'Lora', serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.levels .description {
+    margin-bottom: 45px;
+}
+
+.levels-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.level-card {
+    background: #f8f5f0;
+    border: 1px solid #d8cfc3;
+    padding: 30px 20px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: #39332e;
+}
+
+.level-card span {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    color: #a58b76;
+}
+
+.level-card h3 {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.level-card:hover:not(:disabled) {
+    background: #e9dfd3;
+    transform: translateY(-4px);
+}
+
+.level-card:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* АДАПТАЦІЯ ДЛЯ ТЕЛЕФОНІВ */
+
+@media (max-width: 600px) {
+    .levels-container {
+        grid-template-columns: 1fr;
+    }
+
+    .levels h2 {
+        font-size: 29px;
+    }
+}
+
+/* СТОРІНКА РІВНЯ */
+
+.game-level {
+    display: none;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.game-level h2 {
+    font-family: 'Lora', serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.question-container {
+    background: #f8f5f0;
+    border: 1px solid #d8cfc3;
+    padding: 55px 30px;
+    margin: 50px 0 30px;
+}
+
+.question-number {
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #a58b76;
+}
+
+.question-container h3 {
+    font-family: 'Lora', serif;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: #39332e;
+}
+
+.back-button {
+    display: block;
+    margin: 20px auto;
+    background: transparent;
+    border: none;
+    color: #827467;
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.back-button:hover {
+    color: #39332e;
+}
+
+@media (max-width: 600px) {
+    .game-level h2 {
+        font-size: 29px;
+    }
+
+    .question-container {
+        padding: 35px 20px;
+    }
+
+    .question-container h3 {
+        font-size: 21px;
+    }
+}
+
+/* ЧЕРГА ГРАВЦІВ */
+
+.player-turn {
+    display: inline-block;
+    margin: 15px auto;
+    padding: 12px 25px;
+    border: 1px solid #d8cfc3;
+    background: #eee7de;
+    color: #716050;
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* ЗАВЕРШЕННЯ РІВНЯ */
+
+.completion-message {
+    background: #eee7de;
+    border: 1px solid #d8cfc3;
+    padding: 30px;
+    margin: 30px 0;
+}
+
+.completion-message h3 {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #39332e;
+}
+
+.completion-message p {
+    font-family: 'Lora', serif;
+    color: #716050;
+    line-height: 1.7;
+}

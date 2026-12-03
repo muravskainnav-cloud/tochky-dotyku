@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Точки дотику</title>
+
+    <!-- Підключення шрифтів -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Підключення CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Верхнє меню -->
+
+    <header class="header">
+
+        <div class="brand">
+
+            <img src="top-image.jfif"
+                 alt="Декоративне зображення"
+                 class="brand-image">
+
+            <div class="logo">Точки дотику</div>
+
+        </div>
+
+        <div class="header-number">01 / 08</div>
+
+    </header>
+
+
+    <!-- ГОЛОВНА СТОРІНКА -->
+
+    <main>
+
+        <section class="welcome">
+
+            <div class="decorative-line"></div>
+
+            <p class="subtitle">
+                ПРОСТІР ДЛЯ ДВОХ
+            </p>
+
+            <h1>
+                У кожного свій світ.
+                <span>Але іноді вони перетинаються.</span>
+            </h1>
+
+            <p class="description">
+                Від легких розмов до думок,
+                якими не завжди наважуєшся поділитися.
+                Відкрийте одне одного через запитання.
+            </p>
+
+            <button id="startButton" class="start-button">
+                Розпочати гру
+            </button>
+
+            <p class="bottom-text">
+                Гортай. Відкривай. Пізнавай.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- МЕНЮ ВОСЬМИ РІВНІВ -->
+
+    <section class="levels" id="levels">
+
+        <div class="decorative-line"></div>
+
+        <p class="subtitle">
+            ВАША ІСТОРІЯ ПОЧИНАЄТЬСЯ ТУТ
+        </p>
+
+        <h2>Оберіть свій дотик</h2>
+
+        <p class="description">
+            Кожен рівень — це новий крок назустріч одне одному.
+        </p>
+
+        <div class="levels-container">
+
+            <button class="level-card" data-level="1">
+
+                <span>01</span>
+
+                <h3>Перший дотик</h3>
+
+            </button>
+
+
+            <button class="level-card" data-level="2" disabled>
+
+                <span>02</span>
+
+                <h3>Свої світи</h3>
+
+            </button>
+
+
+            <button class="level-card" data-level="3" disabled>
+
+                <span>03</span>
+
+                <h3>На одній хвилі</h3>
+
+            </button>
+
+
+            <button class="level-card" data-level="4" disabled>
+
+                <span>04</span>
+
+                <h3>Без фільтрів</h3>
+
+            </button>
+
+
+            <button class="level-card" data-level="5" disabled>
+
+                <span>05</span>
+
+                <h3>Між рядків</h3>
+
+            </button>
+
+
+            <button class="level-card" data-level="6" disabled>
+
+                <span>06</span>
+
+                <h3>Точка перетину</h3>
+
+            </button>
+
+
+            <button class="level-card" data-level="7" disabled>
+
+                <span>07</span>
+
+                <h3>Від слів до дій</h3>
+
+            </button>
+
+
+            <button class="level-card" data-level="8" disabled>
+
+                <span>08</span>
+
+                <h3>Дотик у реальності</h3>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ПЕРШИЙ РІВЕНЬ -->
+
+   
+<!-- ПЕРШИЙ РІВЕНЬ -->
+
+<section class="game-level" id="gameLevel">
+
+    <div class="decorative-line"></div>
+
+    <p class="subtitle">РІВЕНЬ 01 / 08</p>
+
+    <h2>Перший дотик</h2>
+
+    <p class="description">
+        Усе починається з першого запитання.
+        Дозвольте собі трохи більше дізнатися одне про одного.
+    </p>
+
+    <div class="question-container">
+
+        <p class="question-number" id="questionNumber">
+            ЗАПИТАННЯ 01 / 10
+        </p>
+
+        <div class="player-turn" id="playerTurn">
+            Зараз відповідає: Гравець 1
+        </div>
+
+        <h3 id="questionText">
+            Яке перше враження ти зазвичай справляєш на людей?
+        </h3>
+
+    </div>
+
+    <button class="start-button" id="nextQuestion">
+        Наступне запитання
+    </button>
+
+    <div class="completion-message" id="completionMessage" style="display: none;">
+
+        <h3>Ви пройшли цей рівень!</h3>
+
+        <p>
+            Один крок назустріч одне одному вже зроблено.
+            Попереду нові відкриття.
+        </p>
+
+    </div>
+
+    <button class="back-button" id="backToLevels">
+        Повернутися до рівнів
+    </button>
+
+</section>
+
+
+<!-- ДРУГИЙ РІВЕНЬ -->
+
+<section class="game-level" id="gameLevel2">
+
+    <div class="decorative-line"></div>
+
+    <p class="subtitle">РІВЕНЬ 02 / 08</p>
+
+    <h2>Свої світи</h2>
+
+    <p class="description">
+        За першими враженнями ховаються цілі світи.
+        Час дізнатися більше про те, що робить вас собою.
+    </p>
+
+    <div class="question-container">
+
+        <p class="question-number" id="questionNumber2">
+            ЗАПИТАННЯ 01 / 10
+        </p>
+
+        <div class="player-turn" id="playerTurn2">
+            Зараз відповідає: Гравець 1
+        </div>
+
+        <h3 id="questionText2">
+            Що для тебе означає бути собою?
+        </h3>
+
+    </div>
+
+    <button class="start-button" id="nextQuestion2">
+        Наступне запитання
+    </button>
+
+    <div class="completion-message" id="completionMessage2" style="display: none;">
+
+        <h3>Ви пройшли цей рівень!</h3>
+
+        <p>
+            Ви відкрили ще трохи своїх світів.
+            Попереду нові відкриття.
+        </p>
+
+    </div>
+
+    <button class="back-button" id="backToLevels2">
+        Повернутися до рівнів
+    </button>
+
+</section>
+
+<!-- ТРЕТІЙ РІВЕНЬ -->
+
+<section class="game-level" id="gameLevel3">
+
+    <div class="decorative-line"></div>
+
+    <p class="subtitle">РІВЕНЬ 03 / 08</p>
+
+    <h2>На одній хвилі</h2>
+
+    <p class="description">
+        Іноді достатньо кількох слів, щоб зрозуміти одне одного.
+        Дізнайтеся, наскільки схожі ваші думки, погляди та відчуття.
+    </p>
+
+    <div class="question-container">
+
+        <p class="question-number" id="questionNumber3">
+            ЗАПИТАННЯ 01 / 10
+        </p>
+
+        <div class="player-turn" id="playerTurn3">
+            Зараз відповідає: Гравець 1
+        </div>
+
+        <h3 id="questionText3">
+            Що для тебе означає бути на одній хвилі з людиною?
+        </h3>
+
+    </div>
+
+    <button class="start-button" id="nextQuestion3">
+        Наступне запитання
+    </button>
+
+    <div class="completion-message" id="completionMessage3" style="display: none;">
+
+        <h3>Ви пройшли цей рівень!</h3>
+
+        <p>
+            Ви знайшли ще більше спільного.
+            Ваша історія продовжується.
+        </p>
+
+    </div>
+
+    <button class="back-button" id="backToLevels3">
+        Повернутися до рівнів
+    </button>
+
+</section>
+
+<!-- ЧЕТВЕРТИЙ РІВЕНЬ -->
+
+<section class="game-level" id="gameLevel4">
+
+    <div class="decorative-line"></div>
+
+    <p class="subtitle">РІВЕНЬ 04 / 08</p>
+
+    <h2>Без фільтрів</h2>
+
+    <p class="description">
+        Час залишити звичні відповіді позаду.
+        Тут можна говорити відверто, ділитися думками
+        та показувати себе справжніми.
+    </p>
+
+    <div class="question-container">
+
+        <p class="question-number" id="questionNumber4">
+            ЗАПИТАННЯ 01 / 10
+        </p>
+
+        <div class="player-turn" id="playerTurn4">
+            Зараз відповідає: Гравець 1
+        </div>
+
+        <h3 id="questionText4">
+            Чи легко тобі говорити про те, що тебе турбує?
+        </h3>
+
+    </div>
+
+    <button class="start-button" id="nextQuestion4">
+        Наступне запитання
+    </button>
+
+    <div class="completion-message" id="completionMessage4" style="display: none;">
+
+        <h3>Ви пройшли цей рівень!</h3>
+
+        <p>
+            Ви стали ще трохи ближчими.
+            Дякуємо за вашу відвертість.
+        </p>
+
+    </div>
+
+    <button class="back-button" id="backToLevels4">
+        Повернутися до рівнів
+    </button>
+
+</section>
+
+<!-- П'ЯТИЙ РІВЕНЬ -->
+
+<section class="game-level" id="gameLevel5">
+
+    <div class="decorative-line"></div>
+
+    <p class="subtitle">РІВЕНЬ 05 / 08</p>
+
+    <h2>Між рядків</h2>
+
+    <p class="description">
+        Не все важливе можна сказати словами.
+        Спробуйте помітити те, що ховається
+        між рядками, поглядами та паузами.
+    </p>
+
+    <div class="question-container">
+
+        <p class="question-number" id="questionNumber5">
+            ЗАПИТАННЯ 01 / 10
+        </p>
+
+        <div class="player-turn" id="playerTurn5">
+            Зараз відповідає: Гравець 1
+        </div>
+
+        <h3 id="questionText5">
+            Чи буває так, що ти хочеш щось сказати, але не знаходиш потрібних слів?
+        </h3>
+
+    </div>
+
+    <button class="start-button" id="nextQuestion5">
+        Наступне запитання
+    </button>
+
+    <div class="completion-message" id="completionMessage5" style="display: none;">
+
+        <h3>Ви пройшли цей рівень!</h3>
+
+        <p>
+            Ви навчилися помічати більше,
+            ніж можна висловити словами.
+        </p>
+
+    </div>
+
+    <button class="back-button" id="backToLevels5">
+        Повернутися до рівнів
+    </button>
+
+</section>
+
+<!-- ШОСТИЙ РІВЕНЬ -->
+
+<section class="game-level" id="gameLevel6">
+
+    <div class="decorative-line"></div>
+
+    <p class="subtitle">РІВЕНЬ 06 / 08</p>
+
+    <h2>Точка перетину</h2>
+
+    <p class="description">
+        Два різні світи можуть мати набагато більше
+        спільного, ніж здається на перший погляд.
+        Час знайти ваші точки перетину.
+    </p>
+
+    <div class="question-container">
+
+        <p class="question-number" id="questionNumber6">
+            ЗАПИТАННЯ 01 / 10
+        </p>
+
+        <div class="player-turn" id="playerTurn6">
+            Зараз відповідає: Гравець 1
+        </div>
+
+        <h3 id="questionText6">
+            У чому ти бачиш найбільшу схожість між нами?
+        </h3>
+
+    </div>
+
+    <button class="start-button" id="nextQuestion6">
+        Наступне запитання
+    </button>
+
+    <div class="completion-message" id="completionMessage6" style="display: none;">
+
+        <h3>Ви пройшли цей рівень!</h3>
+
+        <p>
+            Ви знайшли ще більше спільного
+            між вашими світами.
+        </p>
+
+    </div>
+
+    <button class="back-button" id="backToLevels6">
+        Повернутися до рівнів
+    </button>
+
+</section>
+
+
+<!-- СЬОМИЙ РІВЕНЬ -->
+
+<section class="game-level" id="gameLevel7">
+
+    <div class="decorative-line"></div>
+
+    <p class="subtitle">РІВЕНЬ 07 / 08</p>
+
+    <h2>Від слів до дій</h2>
+
+    <p class="description">
+        Слова можуть багато означати,
+        але саме вчинки допомагають зрозуміти
+        справжнє ставлення людини.
+    </p>
+
+    <div class="question-container">
+
+        <p class="question-number" id="questionNumber7">
+            ЗАПИТАННЯ 01 / 10
+        </p>
+
+        <div class="player-turn" id="playerTurn7">
+            Зараз відповідає: Гравець 1
+        </div>
+
+        <h3 id="questionText7">
+            Який маленький вчинок може показати тобі, що ти важливий для людини?
+        </h3>
+
+    </div>
+
+    <button class="start-button" id="nextQuestion7">
+        Наступне запитання
+    </button>
+
+    <div class="completion-message" id="completionMessage7" style="display: none;">
+
+        <h3>Ви пройшли цей рівень!</h3>
+
+        <p>
+            Ви дізналися, наскільки важливими
+            можуть бути навіть маленькі вчинки.
+        </p>
+
+    </div>
+
+    <button class="back-button" id="backToLevels7">
+        Повернутися до рівнів
+    </button>
+
+</section>
+
+
+<!-- ВОСЬМИЙ РІВЕНЬ -->
+
+<section class="game-level" id="gameLevel8">
+
+    <div class="decorative-line"></div>
+
+    <p class="subtitle">РІВЕНЬ 08 / 08</p>
+
+    <h2>Дотик у реальності</h2>
+
+    <p class="description">
+        Останній етап вашої подорожі.
+        Час залишити запитання позаду
+        та подумати про те, що буде далі.
+    </p>
+
+    <div class="question-container">
+
+        <p class="question-number" id="questionNumber8">
+            ЗАПИТАННЯ 01 / 10
+        </p>
+
+        <div class="player-turn" id="playerTurn8">
+            Зараз відповідає: Гравець 1
+        </div>
+
+        <h3 id="questionText8">
+            Який спільний спогад ти хотів би створити разом?
+        </h3>
+
+    </div>
+
+    <button class="start-button" id="nextQuestion8">
+        Наступне запитання
+    </button>
+
+    <div class="completion-message" id="completionMessage8" style="display: none;">
+
+        <h3>Ви завершили гру!</h3>
+
+        <p>
+            Вісім рівнів, безліч запитань
+            і два світи, які стали трохи ближчими.
+            Дякуємо, що пройшли цю подорож разом!
+        </p>
+
+    </div>
+
+    <button class="back-button" id="backToLevels8">
+        Повернутися до рівнів
+    </button>
+
+</section>
+
+
+    <!-- НИЖНЯ ЧАСТИНА -->
+
+    <footer>
+
+        <p>ТОЧКИ ДОТИКУ © 2026</p>
+
+    </footer>
+
+
+    <!-- ПІДКЛЮЧЕННЯ JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
